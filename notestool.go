@@ -5,14 +5,14 @@ import (
 	"bufio"
 	"os"
 )
-//TesttestTEST
+
 var notes = make(map[int]string)
 var noteCount = 0
 
 func showNotes() {
     fmt.Println("\nNotes:")
     for i := 1; i <= noteCount; i++ {
-        fmt.Printf("%03d - %s\n", i, notes[i])
+        fmt.Printf("%03d - %s", i, notes[i])
     }
 }
 
@@ -22,7 +22,7 @@ func addNote() {
     text = Loeridu1()
     noteCount++
     notes[noteCount] = text
-    fmt.Println("\nNote added successfully.\n")
+    fmt.Println("\nNote added successfully.")
 }
 
 func deleteNote() {
@@ -34,7 +34,7 @@ func deleteNote() {
     }
     if _, ok := notes[noteNum]; ok {
         delete(notes, noteNum)
-        fmt.Println("\nNote deleted successfully.\n")
+        fmt.Println("\nNote deleted successfully.")
         noteCount--
     } else {
         fmt.Println("\nNote not found.")
