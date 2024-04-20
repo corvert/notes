@@ -42,7 +42,7 @@ func deleteNote() {
 }
 
 func main() {
-    fmt.Println("Welcome to the notes tool!\n")
+    fmt.Println("Welcome to the notes tool!")
     for {
         fmt.Println("\nSelect operation:")
         fmt.Println("1. Show notes.")
