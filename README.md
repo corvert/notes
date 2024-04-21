@@ -73,7 +73,7 @@ Notes:
 003 - note three
 ```
 
-- By choosing "3", user can delete the note out of the list by it's number written to the command line, and if they change their mind type in "0" and het returned to the main menu
+- By choosing "3", user can delete the note out of the list by it's number written to the command line, and if they change their mind type in "0" and then returned to the main menu
 
 ```
 Enter the number of note to remove or 0 to cancel:
@@ -85,6 +85,8 @@ Notes:
 002 - note two
 ```
 - After user is done, and wants to exit the tool they need to type in "4" and the tool is closed
+
+*Incase of an invalid input by the user, the programm will repeat the last promt again.*
 
 ## Contributors:
 
