@@ -85,6 +85,18 @@ Notes:
 ```
 - After user is done, and wants to exit the tool they need to type in "4" and the tool is closed
 
+```
+
+Select operation:
+1. Show notes.
+2. Add a note.
+3. Delete a note.
+4. Exit.
+
+
+Exiting...
+```
+
 *Incase of an invalid input by the user, the programm will repeat the last promt again.*
 
 ## Contributors:
