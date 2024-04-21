@@ -16,13 +16,24 @@ func showNotes() {
     }
 }
 
-func addNote() {
-    var text string
-    fmt.Println("\nEnter the note text:")
-    text = Loeridu1()
-    noteCount++
-    notes[noteCount] = text
-    fmt.Println("\nNote added successfully.")
+func addNote(fileName string) {
+	var text string
+	fmt.Println("\nEnter the note text:")
+	text = Loeridu1()
+
+	file, err := os.OpenFile(fileName+".txt", os.O_APPEND|os.O_WRONLY, 0644)
+	if err != nil {
+		fmt.Println("error opening file:", err)
+		return
+	}
+
+	defer file.Close()
+	_, err = file.WriteString(text + "\n")
+	if err != nil {
+		fmt.Println("error:", err)
+		return
+	}
+	fmt.Println("\nNote added successfully.")
 }
 
 func deleteNote() {
@@ -55,7 +66,7 @@ func main() {
         case 1:
             showNotes()
         case 2:
-            addNote()
+            addNote(fileName)
         case 3:
             deleteNote()
         case 4:
