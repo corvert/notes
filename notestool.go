@@ -88,6 +88,11 @@ func addNote(fileName string) {
 	fmt.Println("\nEnter the note text:")
 	text = Loeridu1()
 
+	if text == "" {
+		fmt.Println("You did not enter any note")
+		return
+	}
+
 	file, err := os.OpenFile(fileName, os.O_APPEND|os.O_WRONLY, 0644)
 	if err != nil {
 		fmt.Println("error opening file:", err)
