@@ -6,7 +6,18 @@ import (
 	"os"
 )
 
+func GetNotes(fileName string) []string {
 
+	content, err := os.ReadFile(fileName)
+
+	if err != nil {
+		fmt.Println("error:", err)
+		os.Exit(1)
+	}
+
+	notesid := strings.Split(string(content), "\n")
+	return notesid
+}
 
 func main() {
 
