@@ -17,8 +17,8 @@ func main() {
 	fileName := os.Args[1]
 
 	if _, err := os.Stat(fileName); os.IsNotExist(err) {
-		file, err := os.Create(fileName + ".txt")
-		fmt.Println("\nCreated file: ", fileName+".txt")
+		file, err := os.Create(fileName)
+		fmt.Println("\nCreated file: ", fileName)
 		if err != nil {
 			fmt.Println("Error creating database:", err)
 			os.Exit(1)
