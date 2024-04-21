@@ -82,3 +82,23 @@ func showNotes(fileName string) {
 	}
 
 }
+
+func addNote(fileName string) {
+	var text string
+	fmt.Println("\nEnter the note text:")
+	text = Loeridu1()
+
+	file, err := os.OpenFile(fileName, os.O_APPEND|os.O_WRONLY, 0644)
+	if err != nil {
+		fmt.Println("error opening file:", err)
+		return
+	}
+
+	defer file.Close()
+	_, err = file.WriteString(text + "\n")
+	if err != nil {
+		fmt.Println("error:", err)
+		return
+	}
+	fmt.Println("\nNote added successfully.")
+}
