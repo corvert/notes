@@ -1,9 +1,9 @@
 package main
 
 import (
-    "fmt"
-	"bufio"
+	"fmt"
 	"os"
+	"strings"
 )
 
 func GetNotes(fileName string) []string {
@@ -28,7 +28,7 @@ func main() {
 	fileName := os.Args[1]
 
 	if _, err := os.Stat(fileName); os.IsNotExist(err) {
-		file, err := os.Create(fileName+".txt")
+		file, err := os.Create(fileName + ".txt")
 		fmt.Println("\nCreated file: ", fileName+".txt")
 		if err != nil {
 			fmt.Println("Error creating database:", err)
