@@ -102,3 +102,45 @@ func addNote(fileName string) {
 	}
 	fmt.Println("\nNote added successfully.")
 }
+func deleteNote(fileName string) {
+	notesid := GetNotes(fileName)
+
+	if len(notesid) <= 1 && notesid[len(notesid)-1] == "" {
+		fmt.Println("\nNothing to delete")
+		fmt.Println("Use 'add a note' operation")
+		return
+	}
+
+	fmt.Println("\nEnter the number of note to remove or 0 to cancel:")
+
+	reader := bufio.NewReader(os.Stdin)
+	input, _ := reader.ReadString('\n')
+	noteStr := strings.TrimSpace(input)
+
+	if noteStr == "" {
+		fmt.Println("Error: Enter the notes number you wish to delete.")
+		return
+	}
+	noteNum, err := strconv.Atoi(noteStr)
+	if err != nil {
+		fmt.Println("Error: Only numbers can be used to delete desired your desired note.")
+		return
+	}
+	if noteNum == 0 {
+		return
+	}
+	if noteNum < 0 || noteNum > len(notesid)-1 {
+		fmt.Println("\nError: Note doesn't exist.")
+		return
+	}
+	newNotesid := append(notesid[:noteNum-1], notesid[noteNum:]...)
+
+	noteStr = strings.Join(notesid, "\n")
+	err = os.WriteFile(fileName, []byte(strings.Join(newNotesid, "\n")), 0644)
+
+	if err != nil {
+		fmt.Errorf("error writing to file: %v", err)
+	}
+	fmt.Printf("\nNote %d deleted successfully.\n", noteNum)
+
+}
