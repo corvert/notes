@@ -1,23 +1,12 @@
 package main
 
 import (
+	"bufio"
 	"fmt"
 	"os"
+	"strconv"
 	"strings"
 )
-
-func GetNotes(fileName string) []string {
-
-	content, err := os.ReadFile(fileName)
-
-	if err != nil {
-		fmt.Println("error:", err)
-		os.Exit(1)
-	}
-
-	notesid := strings.Split(string(content), "\n")
-	return notesid
-}
 
 func main() {
 
@@ -63,6 +52,33 @@ func main() {
 		}
 	}
 }
-//dadadada
-// lalalala
-//blala
+
+func GetNotes(fileName string) []string {
+
+	content, err := os.ReadFile(fileName)
+
+	if err != nil {
+		fmt.Println("error:", err)
+		os.Exit(1)
+	}
+
+	notesid := strings.Split(string(content), "\n")
+	return notesid
+}
+
+func showNotes(fileName string) {
+
+	notesid := GetNotes(fileName)
+
+	fmt.Println("\nNotes:")
+	if len(notesid) <= 1 && notesid[len(notesid)-1] == "" {
+		fmt.Println("Please use add a note option to create your first note")
+		return
+	}
+
+	for i := 0; i < len(notesid)-1; i++ {
+		fmt.Printf("%03d - %v \n", i+1, notesid[i])
+
+	}
+
+}
