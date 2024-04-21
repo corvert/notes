@@ -1,4 +1,4 @@
-# CypherTool documentation
+# Notestool documentation
 
 ## Contributors:
 
