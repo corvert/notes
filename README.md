@@ -28,8 +28,7 @@ To run the program you will need to follow these steps:
   ./notestool coding_ideas //"coding_ideas" is the name for a new database
 ```
 - When it starts you can see it the Welcome message
-- Menu list suggests the user to choose one of the following opeartions(1. Show notes; 2. Add a note; 3. Delete a note; 4. Exit)
-
+- Menu list suggests the user to choose one of the following opeartions
 ```
 Welcome to the notes tool!
 
@@ -41,7 +40,7 @@ Select operation:
 ```
 
 - User enters "1" and the tool shows the existing list of notes
-- Right after it was printed, it shows the main menu again - to let user choose oher options or exit
+- Right after it was printed, it shows the main menu again.
 
 ```
 Notes:
@@ -64,7 +63,7 @@ note three //for instance this is the user input
 ```
 
 - Right after the operation is done, user is back to the main menu
-- User can now check if the note was written to the notes' list by entering "1" again and will see the new note added, nd after will be back to the main menu
+- User can now check if the note was written to the notes' list by entering "1".
 
 ```
 Notes:
@@ -73,7 +72,7 @@ Notes:
 003 - note three
 ```
 
-- By choosing "3", user can delete the note out of the list by it's number written to the command line, and if they change their mind type in "0" and then returned to the main menu
+- By choosing "3", user can delete the note out of the list by it's number written to the command line or cancel choice with "0"
 
 ```
 Enter the number of note to remove or 0 to cancel:
