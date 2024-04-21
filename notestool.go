@@ -144,3 +144,11 @@ func deleteNote(fileName string) {
 	fmt.Printf("\nNote %d deleted successfully.\n", noteNum)
 
 }
+
+func Loeridu1() string {
+
+	reader := bufio.NewReader(os.Stdin)
+	input, _ := reader.ReadString('\n')
+	input = strings.TrimSpace(input)
+	return input
+}
