@@ -10,6 +10,9 @@ This is a simple command-line notes tool written in Go. It allows users to manag
 
 To run the program you will need to follow these steps:
 - Run the program
+  ```
+  ./notestool coding_ideas //"coding_ideas" is the name for a new database
+  ```
 - When it starts you can see it the Welcome message
 - Menu list suggests the user to choose one of the following opeartions(1. Show notes; 2. Add a note; 3. Delete a note; 4. Exit)
 
