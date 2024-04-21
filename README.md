@@ -7,9 +7,8 @@ This is a simple command-line notes tool written in Go. It allows users to manag
 ## Explanation:
 
 
-1. **Compile**: Start by compiling the code using `go build notestool.go`.
-2. **Run**: Launch the executable, providing the desired filename for your notes database, e.g., `./notestool coding_ideas`.
-3. **Interact**: Engage with the user-friendly menu system to perform various operations on your notes:
+1. **Run**: Launch the executable, providing the desired filename for your notes database, e.g., `./notestool coding_ideas`.
+2. **Interact**: Engage with the user-friendly menu system to perform various operations on your notes:
    - **Show notes**: Display all existing notes.
    - **Add a note**: Append a new note to your database.
    - **Delete a note**: Remove a specific note from your collection.
