@@ -89,6 +89,6 @@ Notes:
 ## Contributors:
 
 __Joakim Ungerson__<br>
-__Nimi2__<br>
+__Orvet Priimägi__<br>
 __Rauno Tilts__<br>
 <br>
