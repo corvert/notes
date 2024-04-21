@@ -6,52 +6,6 @@ import (
 	"os"
 )
 
-var notes = make(map[int]string)
-var noteCount = 0
-
-func showNotes() {
-    fmt.Println("\nNotes:")
-    for i := 1; i <= noteCount; i++ {
-        fmt.Printf("%03d - %s", i, notes[i])
-    }
-}
-
-func addNote(fileName string) {
-	var text string
-	fmt.Println("\nEnter the note text:")
-	text = Loeridu1()
-
-	file, err := os.OpenFile(fileName+".txt", os.O_APPEND|os.O_WRONLY, 0644)
-	if err != nil {
-		fmt.Println("error opening file:", err)
-		return
-	}
-
-	defer file.Close()
-	_, err = file.WriteString(text + "\n")
-	if err != nil {
-		fmt.Println("error:", err)
-		return
-	}
-	fmt.Println("\nNote added successfully.")
-}
-
-func deleteNote() {
-    var noteNum int
-    fmt.Println("\nEnter the number of note to remove or 0 to cancel:")
-    fmt.Scanln(&noteNum)
-    if noteNum == 0 {
-        return
-    }
-    if _, ok := notes[noteNum]; ok {
-        delete(notes, noteNum)
-        fmt.Println("\nNote deleted successfully.")
-        noteCount--
-    } else {
-        fmt.Println("\nNote not found.")
-    }
-}
-
 
 
 func main() {
